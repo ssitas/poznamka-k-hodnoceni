@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poznámka k hodnocení</title>
+    <!-- Používáme Tailwind CSS pro jednoduché a rychlé stylování -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Použití fontu Inter pro moderní vzhled */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+    <!-- Hlavní kontejner stránky s kartou -->
+    <div class="bg-white rounded-lg shadow-lg overflow-hidden max-w-2xl w-full mx-4">
+        
+        <!-- Modrá horní lišta s nadpisem -->
+        <div class="bg-blue-600 text-white p-4 sm:p-6 text-center rounded-t-lg">
+            <h1 class="text-xl sm:text-2xl font-bold">Poznámka k hodnocení</h1>
+        </div>
+
+        <!-- Obsah poznámky -->
+        <div class="p-6 sm:p-8 space-y-4">
+            <!-- Předmět -->
+            <div>
+                <span class="font-semibold text-gray-700">Předmět:</span>
+                <span class="text-gray-900 ml-2">ANJ</span>
+            </div>
+
+            <!-- Známka -->
+            <div>
+                <span class="font-semibold text-gray-700">Známka:</span>
+                <span class="text-gray-900 ml-2">5</span>
+            </div>
+
+            <!-- Téma -->
+            <div>
+                <span class="font-semibold text-gray-700">Téma:</span>
+                <span class="text-gray-900 ml-2">Vstupní test, standardy</span>
+            </div>
+
+            <!-- Hlavní poznámka -->
+            <div class="bg-gray-50 p-4 rounded-lg border border-gray-200 mt-4">
+                <span class="font-semibold text-gray-700 block mb-2">Poznámka:</span>
+                <p class="text-gray-800 leading-relaxed">
+                    Dobrý den všem. Ti, co test nepsali, jej budou psát po příchodu do školy (Volf Matěj, Bečák Ondřej, Suchý Robin, namísto známky máte proškrtnuto). Průměr třídy je nyní 4,93. Poprosím o klid a věřím, že to brzy společně opravíme a známky si zlepšíte. Jak již bylo avizováno, standardy nejsou zrovna jednoduché. Ve středu se domluvíme na nějakém malém testíku, který bude již rozhodně jednodušší. Zdraví KJ
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
